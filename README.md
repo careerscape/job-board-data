@@ -4,7 +4,7 @@ Careerscape, a US staffing and recruiting agency, publishes monthly figures from
 
 Home of this dataset: https://data.cs-recruiters.com/dataset/
 Publisher: Careerscape, https://cs-recruiters.com/
-Months covered: 2026-12 to 2026-12. Last built 2026-12-11T07:38:10Z.
+Months covered: 2026-12 to 2026-12. Last built 2026-12-11T07:48:34Z.
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Files
@@ -62,6 +62,12 @@ Collection opened on 2026-12-09, so 2026-12 is a partial month. A month is added
 - `completed_surveys`: surveys completed in that month. Every question is required, so each one has an answer to every question.
 - `question_id`, `question`, `answer`: the question and one of its answer choices. For the salary question the answer starts with the career level, because the ranges differ by level.
 - `responses`: how many people chose that answer. `share_percent`: that number as a share of completed surveys.
+
+## How to cite
+
+Careerscape. (2026). Careerscape Job Board Data [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25028765
+
+DOI: https://doi.org/10.5281/zenodo.25028765 (always points to the newest version). A fixed copy of each finished month is kept at https://data.cs-recruiters.com/dataset/YYYY-MM/.
 
 ## Privacy
 
