@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Careerscape Job Board Data"
+authors:
+  - name: "Careerscape"
+    website: "https://cs-recruiters.com/"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25028765"
+    description: "All versions; resolves to the newest"
+doi: "10.5281/zenodo.25028765"
+url: "https://data.cs-recruiters.com/dataset/"
+repository: "https://github.com/careerscape/job-board-data"
+license: CC-BY-4.0
+version: "2026-12"
+date-released: "2026-12-09"
+abstract: "This monthly dataset from Careerscape’s job board covers open jobs, median posted pay, applications and visitors, with figures available from December 2026."
+keywords:
+  - job postings
+  - job applications
+  - labor market
+  - staffing
+  - pay
+  - United States
