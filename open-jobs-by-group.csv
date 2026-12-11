@@ -1,54 +1,54 @@
 month,as_of,dimension,value,open_jobs,jobs_listing_pay,median_hourly_pay_usd,median_yearly_pay_usd
-2026-12,2026-12-11T07:38:10Z,all,All open jobs,139,137,28.0,88000
-2026-12,2026-12-11T07:38:10Z,field,Information Technology,28,27,,185000
-2026-12,2026-12-11T07:38:10Z,field,Healthcare,19,19,32.0,77750
-2026-12,2026-12-11T07:38:10Z,field,Accounting & Finance,17,17,29.5,88000
-2026-12,2026-12-11T07:38:10Z,field,Operations,15,15,,70000
-2026-12,2026-12-11T07:38:10Z,field,Manufacturing,8,8,,70000
-2026-12,2026-12-11T07:38:10Z,field,Engineering,6,6,,197500
-2026-12,2026-12-11T07:38:10Z,field,Sales,6,6,,95000
-2026-12,2026-12-11T07:38:10Z,field,Marketing & Advertising,5,5,25.0,
-2026-12,2026-12-11T07:38:10Z,field,Administrative & Clerical,4,4,,
-2026-12,2026-12-11T07:38:10Z,field,Consulting,4,4,,104500
-2026-12,2026-12-11T07:38:10Z,field,Environmental,4,4,,
-2026-12,2026-12-11T07:38:10Z,field,Human Resources,4,4,,
-2026-12,2026-12-11T07:38:10Z,field,Biotechnology,3,3,,
-2026-12,2026-12-11T07:38:10Z,field,Design,3,3,,
-2026-12,2026-12-11T07:38:10Z,field,Legal & Compliance,3,3,,95000
-2026-12,2026-12-11T07:38:10Z,field,Customer Service,2,2,,
-2026-12,2026-12-11T07:38:10Z,field,Insurance,2,2,,
-2026-12,2026-12-11T07:38:10Z,field,Pharmaceutical,2,2,,
-2026-12,2026-12-11T07:38:10Z,field,Construction & Real Estate,1,1,,
-2026-12,2026-12-11T07:38:10Z,field,Energy & Utilities,1,0,,
-2026-12,2026-12-11T07:38:10Z,field,Fashion & Beauty,1,1,,
-2026-12,2026-12-11T07:38:10Z,field,Hospitality & Tourism,1,1,,
-2026-12,2026-12-11T07:38:10Z,state,Pennsylvania,22,22,29.0,91000
-2026-12,2026-12-11T07:38:10Z,state,New York,21,21,28.0,117500
-2026-12,2026-12-11T07:38:10Z,state,Massachusetts,18,18,32.75,92750
-2026-12,2026-12-11T07:38:10Z,state,Texas,15,15,24.5,103000
-2026-12,2026-12-11T07:38:10Z,state,Not stated,11,9,,57000
-2026-12,2026-12-11T07:38:10Z,state,California,10,10,26.5,127500
-2026-12,2026-12-11T07:38:10Z,state,New Jersey,7,7,22.0,85000
-2026-12,2026-12-11T07:38:10Z,state,Connecticut,6,6,32.0,76500
-2026-12,2026-12-11T07:38:10Z,state,Ohio,5,5,,65000
-2026-12,2026-12-11T07:38:10Z,state,Florida,4,4,,218750
-2026-12,2026-12-11T07:38:10Z,state,Georgia,4,4,,65000
-2026-12,2026-12-11T07:38:10Z,state,Virginia,4,4,,183750
-2026-12,2026-12-11T07:38:10Z,state,Arizona,2,2,,
-2026-12,2026-12-11T07:38:10Z,state,Delaware,2,2,,
-2026-12,2026-12-11T07:38:10Z,state,New Hampshire,2,2,,
-2026-12,2026-12-11T07:38:10Z,state,Colorado,1,1,,
-2026-12,2026-12-11T07:38:10Z,state,Illinois,1,1,,
-2026-12,2026-12-11T07:38:10Z,state,Indiana,1,1,,
-2026-12,2026-12-11T07:38:10Z,state,Iowa,1,1,,
-2026-12,2026-12-11T07:38:10Z,state,North Carolina,1,1,,
-2026-12,2026-12-11T07:38:10Z,state,Washington,1,1,,
-2026-12,2026-12-11T07:38:10Z,workplace,On-site,74,74,25.75,88000
-2026-12,2026-12-11T07:38:10Z,workplace,Hybrid,54,54,32.0,97500
-2026-12,2026-12-11T07:38:10Z,workplace,Remote,11,9,,57000
-2026-12,2026-12-11T07:38:10Z,job_type,Full-time,94,92,,88000
-2026-12,2026-12-11T07:38:10Z,job_type,Part-time,17,17,28.0,
-2026-12,2026-12-11T07:38:10Z,job_type,Contract,10,10,37.5,87000
-2026-12,2026-12-11T07:38:10Z,job_type,Temporary,9,9,29.0,
-2026-12,2026-12-11T07:38:10Z,job_type,Internship,7,7,23.0,
-2026-12,2026-12-11T07:38:10Z,job_type,Other,2,2,,
+2026-12,2026-12-11T07:48:34Z,all,All open jobs,139,137,28.0,88000
+2026-12,2026-12-11T07:48:34Z,field,Information Technology,28,27,,185000
+2026-12,2026-12-11T07:48:34Z,field,Healthcare,19,19,32.0,77750
+2026-12,2026-12-11T07:48:34Z,field,Accounting & Finance,17,17,29.5,88000
+2026-12,2026-12-11T07:48:34Z,field,Operations,15,15,,70000
+2026-12,2026-12-11T07:48:34Z,field,Manufacturing,8,8,,70000
+2026-12,2026-12-11T07:48:34Z,field,Engineering,6,6,,197500
+2026-12,2026-12-11T07:48:34Z,field,Sales,6,6,,95000
+2026-12,2026-12-11T07:48:34Z,field,Marketing & Advertising,5,5,25.0,
+2026-12,2026-12-11T07:48:34Z,field,Administrative & Clerical,4,4,,
+2026-12,2026-12-11T07:48:34Z,field,Consulting,4,4,,104500
+2026-12,2026-12-11T07:48:34Z,field,Environmental,4,4,,
+2026-12,2026-12-11T07:48:34Z,field,Human Resources,4,4,,
+2026-12,2026-12-11T07:48:34Z,field,Biotechnology,3,3,,
+2026-12,2026-12-11T07:48:34Z,field,Design,3,3,,
+2026-12,2026-12-11T07:48:34Z,field,Legal & Compliance,3,3,,95000
+2026-12,2026-12-11T07:48:34Z,field,Customer Service,2,2,,
+2026-12,2026-12-11T07:48:34Z,field,Insurance,2,2,,
+2026-12,2026-12-11T07:48:34Z,field,Pharmaceutical,2,2,,
+2026-12,2026-12-11T07:48:34Z,field,Construction & Real Estate,1,1,,
+2026-12,2026-12-11T07:48:34Z,field,Energy & Utilities,1,0,,
+2026-12,2026-12-11T07:48:34Z,field,Fashion & Beauty,1,1,,
+2026-12,2026-12-11T07:48:34Z,field,Hospitality & Tourism,1,1,,
+2026-12,2026-12-11T07:48:34Z,state,Pennsylvania,22,22,29.0,91000
+2026-12,2026-12-11T07:48:34Z,state,New York,21,21,28.0,117500
+2026-12,2026-12-11T07:48:34Z,state,Massachusetts,18,18,32.75,92750
+2026-12,2026-12-11T07:48:34Z,state,Texas,15,15,24.5,103000
+2026-12,2026-12-11T07:48:34Z,state,Not stated,11,9,,57000
+2026-12,2026-12-11T07:48:34Z,state,California,10,10,26.5,127500
+2026-12,2026-12-11T07:48:34Z,state,New Jersey,7,7,22.0,85000
+2026-12,2026-12-11T07:48:34Z,state,Connecticut,6,6,32.0,76500
+2026-12,2026-12-11T07:48:34Z,state,Ohio,5,5,,65000
+2026-12,2026-12-11T07:48:34Z,state,Florida,4,4,,218750
+2026-12,2026-12-11T07:48:34Z,state,Georgia,4,4,,65000
+2026-12,2026-12-11T07:48:34Z,state,Virginia,4,4,,183750
+2026-12,2026-12-11T07:48:34Z,state,Arizona,2,2,,
+2026-12,2026-12-11T07:48:34Z,state,Delaware,2,2,,
+2026-12,2026-12-11T07:48:34Z,state,New Hampshire,2,2,,
+2026-12,2026-12-11T07:48:34Z,state,Colorado,1,1,,
+2026-12,2026-12-11T07:48:34Z,state,Illinois,1,1,,
+2026-12,2026-12-11T07:48:34Z,state,Indiana,1,1,,
+2026-12,2026-12-11T07:48:34Z,state,Iowa,1,1,,
+2026-12,2026-12-11T07:48:34Z,state,North Carolina,1,1,,
+2026-12,2026-12-11T07:48:34Z,state,Washington,1,1,,
+2026-12,2026-12-11T07:48:34Z,workplace,On-site,74,74,25.75,88000
+2026-12,2026-12-11T07:48:34Z,workplace,Hybrid,54,54,32.0,97500
+2026-12,2026-12-11T07:48:34Z,workplace,Remote,11,9,,57000
+2026-12,2026-12-11T07:48:34Z,job_type,Full-time,94,92,,88000
+2026-12,2026-12-11T07:48:34Z,job_type,Part-time,17,17,28.0,
+2026-12,2026-12-11T07:48:34Z,job_type,Contract,10,10,37.5,87000
+2026-12,2026-12-11T07:48:34Z,job_type,Temporary,9,9,29.0,
+2026-12,2026-12-11T07:48:34Z,job_type,Internship,7,7,23.0,
+2026-12,2026-12-11T07:48:34Z,job_type,Other,2,2,,
