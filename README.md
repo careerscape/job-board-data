@@ -4,7 +4,7 @@ Careerscape, a US staffing and recruiting agency, publishes monthly figures from
 
 Home of this dataset: https://data.cs-recruiters.com/dataset/
 Publisher: Careerscape, https://cs-recruiters.com/
-Months covered: 2026-12 to 2026-12. Last built 2026-12-04T07:58:29Z.
+Months covered: 2026-12 to 2026-12. Last built 2026-12-11T07:38:10Z.
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Files
@@ -14,6 +14,10 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - `applications-by-state.csv`: Job applications over the last 12 months by the state of the job, one row per state per month.
 - `site-totals.csv`: Site totals for open jobs, applications and visitors, one row per figure per month.
 - `careerscape-job-board.json`: Everything above in one JSON file.
+- `candidate-survey.csv`: Candidate survey answers, one row per answer choice per month.
+- `candidate-survey.json`: The candidate survey: the questions, the answer choices and the counts by month.
+- `site-traffic.csv`: Site visitors, sessions and page views by month, copied from Google Analytics.
+- `site-traffic.json`: The same traffic figures, with the last 28 days and the split by device.
 
 ## Columns
 
@@ -38,6 +42,26 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 ### site-totals.csv
 
 - `month`, `as_of`, `metric`, `value`: one figure per row, such as `open_jobs`, `applications_last_12_months` or `visitors_last_30_days`.
+
+### site-traffic.csv and site-traffic.json
+
+Copied from Google Analytics once a day through the Google Analytics Data API. To check any figure, open the live report hosted by Google: https://datastudio.google.com/reporting/0d143180-c07b-40b2-a09a-63f560861a66
+
+- `month`: the month the row describes (YYYY-MM). The current month is not finished.
+- `visitors`, `sessions`, `page_views`: the totals Google Analytics reports for cs-recruiters.com in that month.
+- `source`, `check_against`: where the figures come from and the address of the live report.
+- The JSON file also has the last 28 days and the split by device.
+
+### candidate-survey.csv and candidate-survey.json
+
+Answers that candidates chose to give in a survey in the Careerscape candidate portal after applying for a job. Counts only.
+
+Collection opened on 2026-12-09, so 2026-12 is a partial month. A month is added when it starts. Answers for a month, and for all months together, are listed once at least 5 surveys have been completed in it; before that only the number of completed surveys is given.
+
+- `month`: the month the surveys were completed in (YYYY-MM), or `all` for every month together.
+- `completed_surveys`: surveys completed in that month. Every question is required, so each one has an answer to every question.
+- `question_id`, `question`, `answer`: the question and one of its answer choices. For the salary question the answer starts with the career level, because the ranges differ by level.
+- `responses`: how many people chose that answer. `share_percent`: that number as a share of completed surveys.
 
 ## Privacy
 
