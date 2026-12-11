@@ -1,0 +1,926 @@
+{
+ "name": "Careerscape candidate survey",
+ "about": "Answers that candidates chose to give in a survey in the Careerscape candidate portal after applying for a job. Counts only.",
+ "collecting_since": "2026-12-09",
+ "note": "Collection opened on 2026-12-09, so 2026-12 is a partial month. A month is added when it starts. Answers for a month, and for all months together, are listed once at least 5 surveys have been completed in it; before that only the number of completed surveys is given.",
+ "minimum_group": 5,
+ "generated": "2026-12-11T07:38:08Z",
+ "completed_surveys": 182,
+ "questions": [
+  {
+   "id": "level",
+   "step": 1,
+   "section": "About you",
+   "question": "What level would you consider yourself in your field?",
+   "choose": "one",
+   "options": {
+    "entry": "Entry level",
+    "mid": "Mid level",
+    "senior": "Senior",
+    "lead": "Lead or manager",
+    "director": "Director or above"
+   }
+  },
+  {
+   "id": "years",
+   "step": 1,
+   "section": "About you",
+   "question": "How many years of work experience do you have?",
+   "choose": "one",
+   "options": {
+    "u1": "Less than 1",
+    "y1_2": "1 to 2",
+    "y3_5": "3 to 5",
+    "y6_10": "6 to 10",
+    "y11_15": "11 to 15",
+    "y16p": "16 or more"
+   }
+  },
+  {
+   "id": "field",
+   "step": 1,
+   "section": "About you",
+   "question": "Which field do you work in, or want to work in?",
+   "choose": "one",
+   "options": {
+    "support": "Customer service and support",
+    "admin": "Administrative and office",
+    "finance": "Accounting and finance",
+    "health": "Healthcare",
+    "tech": "Technology and IT",
+    "sales": "Sales",
+    "marketing": "Marketing",
+    "hr": "Human resources",
+    "ops": "Operations and logistics",
+    "education": "Education",
+    "engineering": "Engineering",
+    "legal": "Legal",
+    "trades": "Skilled trades and manufacturing",
+    "retail": "Hospitality and retail",
+    "other": "Something else"
+   }
+  },
+  {
+   "id": "situation",
+   "step": 1,
+   "section": "About you",
+   "question": "Which best describes you right now?",
+   "choose": "one",
+   "options": {
+    "emp_active": "Employed and actively looking",
+    "emp_open": "Employed and open to offers",
+    "unemp": "Not working and looking",
+    "student": "Student or recent graduate",
+    "returning": "Returning to work after a break"
+   }
+  },
+  {
+   "id": "education",
+   "step": 1,
+   "section": "About you",
+   "question": "What is your highest level of education?",
+   "choose": "one",
+   "options": {
+    "hs": "High school or GED",
+    "some": "Some college",
+    "assoc": "Associate degree",
+    "bach": "Bachelor's degree",
+    "grad": "Master's degree or higher",
+    "trade": "Trade or vocational certificate"
+   }
+  },
+  {
+   "id": "salary_target",
+   "step": 2,
+   "section": "Pay",
+   "question": "What yearly salary range are you looking for?",
+   "choose": "one",
+   "options": {
+    "entry:u35": "Entry level: Under $35k",
+    "entry:s35_45": "Entry level: $35k to $45k",
+    "entry:s45_55": "Entry level: $45k to $55k",
+    "entry:s55_65": "Entry level: $55k to $65k",
+    "entry:o65": "Entry level: Over $65k",
+    "mid:u50": "Mid level: Under $50k",
+    "mid:s50_65": "Mid level: $50k to $65k",
+    "mid:s65_80": "Mid level: $65k to $80k",
+    "mid:s80_100": "Mid level: $80k to $100k",
+    "mid:o100": "Mid level: Over $100k",
+    "senior:u70": "Senior: Under $70k",
+    "senior:s70_90": "Senior: $70k to $90k",
+    "senior:s90_110": "Senior: $90k to $110k",
+    "senior:s110_140": "Senior: $110k to $140k",
+    "senior:o140": "Senior: Over $140k",
+    "lead:u80": "Lead or manager: Under $80k",
+    "lead:s80_100": "Lead or manager: $80k to $100k",
+    "lead:s100_130": "Lead or manager: $100k to $130k",
+    "lead:s130_160": "Lead or manager: $130k to $160k",
+    "lead:o160": "Lead or manager: Over $160k",
+    "director:u120": "Director or above: Under $120k",
+    "director:s120_150": "Director or above: $120k to $150k",
+    "director:s150_200": "Director or above: $150k to $200k",
+    "director:s200_250": "Director or above: $200k to $250k",
+    "director:o250": "Director or above: Over $250k"
+   }
+  },
+  {
+   "id": "salary_now",
+   "step": 2,
+   "section": "Pay",
+   "question": "What is your current or most recent yearly pay?",
+   "choose": "one",
+   "options": {
+    "none": "I have not had a paid job yet",
+    "u35": "Under $35k",
+    "s35_50": "$35k to $50k",
+    "s50_65": "$50k to $65k",
+    "s65_80": "$65k to $80k",
+    "s80_100": "$80k to $100k",
+    "s100_130": "$100k to $130k",
+    "s130_160": "$130k to $160k",
+    "o160": "Over $160k",
+    "pnts": "Prefer not to say"
+   }
+  },
+  {
+   "id": "pay_type",
+   "step": 2,
+   "section": "Pay",
+   "question": "Would you rather be paid hourly or by salary?",
+   "choose": "one",
+   "options": {
+    "hourly": "Hourly",
+    "salary": "Salary",
+    "either": "No preference"
+   }
+  },
+  {
+   "id": "raise_switch",
+   "step": 2,
+   "section": "Pay",
+   "question": "What is the smallest raise that would make you change jobs?",
+   "choose": "one",
+   "options": {
+    "same": "I would move for the same pay",
+    "p5": "About 5%",
+    "p10": "About 10%",
+    "p15": "About 15%",
+    "p20": "About 20%",
+    "o20": "More than 20%"
+   }
+  },
+  {
+   "id": "no_pay_listed",
+   "step": 2,
+   "section": "Pay",
+   "question": "When a job post does not list the pay, what do you do?",
+   "choose": "one",
+   "options": {
+    "skip": "I do not apply",
+    "less": "I am less likely to apply",
+    "same": "It does not change anything"
+   }
+  },
+  {
+   "id": "arrangement",
+   "step": 3,
+   "section": "What you want",
+   "question": "Where do you want to work?",
+   "choose": "one",
+   "options": {
+    "remote": "Remote only",
+    "hybrid": "Hybrid",
+    "onsite": "On site",
+    "any": "No preference"
+   }
+  },
+  {
+   "id": "commute",
+   "step": 3,
+   "section": "What you want",
+   "question": "What is the longest one-way commute you would accept?",
+   "choose": "one",
+   "options": {
+    "none": "None, I only want remote work",
+    "m15": "Up to 15 minutes",
+    "m30": "Up to 30 minutes",
+    "m45": "Up to 45 minutes",
+    "m60": "Up to an hour",
+    "o60": "More than an hour"
+   }
+  },
+  {
+   "id": "relocate",
+   "step": 3,
+   "section": "What you want",
+   "question": "Would you move for a job?",
+   "choose": "one",
+   "options": {
+    "yes": "Yes",
+    "maybe": "Yes, for the right offer",
+    "no": "No"
+   }
+  },
+  {
+   "id": "job_type",
+   "step": 3,
+   "section": "What you want",
+   "question": "What kind of work are you looking for?",
+   "choose": "one",
+   "options": {
+    "full": "Full time",
+    "part": "Part time",
+    "contract": "Contract or temporary",
+    "any": "Any of these"
+   }
+  },
+  {
+   "id": "factors",
+   "step": 3,
+   "section": "What you want",
+   "question": "What matters most when you choose a job? Pick up to three.",
+   "choose": "up to 3",
+   "options": {
+    "pay": "Pay",
+    "flex": "Remote or flexible work",
+    "growth": "Career growth",
+    "stability": "Job stability",
+    "benefits": "Benefits",
+    "people": "A good manager and team",
+    "mission": "What the company does",
+    "schedule": "The schedule"
+   }
+  },
+  {
+   "id": "benefit",
+   "step": 3,
+   "section": "What you want",
+   "question": "Which benefit matters most to you?",
+   "choose": "one",
+   "options": {
+    "health": "Health insurance",
+    "pto": "Paid time off",
+    "retire": "Retirement plan with a match",
+    "flex": "Remote or flexible work",
+    "bonus": "Bonus",
+    "training": "Training or tuition help",
+    "leave": "Parental leave"
+   }
+  },
+  {
+   "id": "search_length",
+   "step": 4,
+   "section": "Your job search",
+   "question": "How long have you been looking?",
+   "choose": "one",
+   "options": {
+    "new": "I just started",
+    "u1": "Less than a month",
+    "m1_3": "1 to 3 months",
+    "m3_6": "3 to 6 months",
+    "m6_12": "6 to 12 months",
+    "o12": "More than a year"
+   }
+  },
+  {
+   "id": "apps_30",
+   "step": 4,
+   "section": "Your job search",
+   "question": "How many jobs have you applied to in the last 30 days?",
+   "choose": "one",
+   "options": {
+    "none": "None",
+    "a1_5": "1 to 5",
+    "a6_15": "6 to 15",
+    "a16_30": "16 to 30",
+    "a31_60": "31 to 60",
+    "o60": "More than 60"
+   }
+  },
+  {
+   "id": "interviews_30",
+   "step": 4,
+   "section": "Your job search",
+   "question": "How many interviews did you get in the last 30 days?",
+   "choose": "one",
+   "options": {
+    "none": "None",
+    "i1": "1",
+    "i2_3": "2 or 3",
+    "i4_5": "4 or 5",
+    "i6p": "6 or more"
+   }
+  },
+  {
+   "id": "no_reply",
+   "step": 4,
+   "section": "Your job search",
+   "question": "How many of the employers you applied to never replied?",
+   "choose": "one",
+   "options": {
+    "few": "Almost none",
+    "quarter": "About a quarter",
+    "half": "About half",
+    "most": "About three quarters",
+    "all": "Almost all",
+    "na": "I have not applied yet"
+   }
+  },
+  {
+   "id": "frustration",
+   "step": 4,
+   "section": "Your job search",
+   "question": "What is the most frustrating part of looking for a job?",
+   "choose": "one",
+   "options": {
+    "silence": "Never hearing back",
+    "no_pay": "Pay that is not listed",
+    "long_forms": "Long applications",
+    "fake": "Jobs that are fake or already filled",
+    "rounds": "Too many interview rounds",
+    "few_jobs": "Too few openings in my field",
+    "fit": "Being told I am over or under qualified"
+   }
+  },
+  {
+   "id": "sources",
+   "step": 4,
+   "section": "Your job search",
+   "question": "Where do you find jobs? Pick all that apply.",
+   "choose": "up to 7",
+   "options": {
+    "boards": "Job boards",
+    "company": "Company websites",
+    "linkedin": "LinkedIn",
+    "referral": "People I know",
+    "recruiter": "Recruiters and staffing firms",
+    "social": "Social media",
+    "search": "Search engines"
+   }
+  },
+  {
+   "id": "scam",
+   "step": 4,
+   "section": "Your job search",
+   "question": "Have you come across a fake or scam job post?",
+   "choose": "one",
+   "options": {
+    "many": "Yes, more than once",
+    "once": "Yes, once",
+    "no": "No",
+    "unsure": "Not sure"
+   }
+  },
+  {
+   "id": "process_length",
+   "step": 5,
+   "section": "Hiring and outlook",
+   "question": "What is the longest hiring process you would stay in?",
+   "choose": "one",
+   "options": {
+    "w1": "About a week",
+    "w2": "About two weeks",
+    "w4": "Three to four weeks",
+    "w8": "One to two months",
+    "any": "As long as it takes"
+   }
+  },
+  {
+   "id": "rounds",
+   "step": 5,
+   "section": "Hiring and outlook",
+   "question": "How many interview rounds is too many?",
+   "choose": "one",
+   "options": {
+    "r2": "More than one",
+    "r3": "More than two",
+    "r4": "More than three",
+    "r5": "More than four",
+    "none": "No number is too many"
+   }
+  },
+  {
+   "id": "ai_use",
+   "step": 5,
+   "section": "Hiring and outlook",
+   "question": "Do you use AI tools for your resume or applications?",
+   "choose": "one",
+   "options": {
+    "often": "Yes, regularly",
+    "some": "Sometimes",
+    "plan": "Not yet, but I plan to",
+    "no": "No"
+   }
+  },
+  {
+   "id": "ai_screen",
+   "step": 5,
+   "section": "Hiring and outlook",
+   "question": "How do you feel about employers using AI to screen applications?",
+   "choose": "one",
+   "options": {
+    "ok": "Comfortable",
+    "neutral": "Neutral",
+    "not_ok": "Uncomfortable",
+    "depends": "It depends on how it is used"
+   }
+  },
+  {
+   "id": "confidence",
+   "step": 5,
+   "section": "Hiring and outlook",
+   "question": "How confident are you that you will find a job in the next three months?",
+   "choose": "one",
+   "options": {
+    "very": "Very confident",
+    "some": "Somewhat confident",
+    "low": "Not very confident",
+    "none": "Not confident at all"
+   }
+  },
+  {
+   "id": "remote_cut",
+   "step": 5,
+   "section": "Hiring and outlook",
+   "question": "Would you take lower pay to work remotely?",
+   "choose": "one",
+   "options": {
+    "no": "No",
+    "p5": "Yes, up to 5% less",
+    "p10": "Yes, up to 10% less",
+    "o10": "Yes, more than 10% less",
+    "already": "I already work remotely"
+   }
+  }
+ ],
+ "all_months": {
+  "level": {
+   "lead": 24,
+   "senior": 31,
+   "director": 3,
+   "entry": 60,
+   "mid": 64
+  },
+  "years": {
+   "y11_15": 23,
+   "y16p": 53,
+   "y3_5": 35,
+   "y6_10": 32,
+   "u1": 16,
+   "y1_2": 23
+  },
+  "field": {
+   "hr": 7,
+   "admin": 59,
+   "education": 4,
+   "other": 9,
+   "health": 9,
+   "ops": 10,
+   "support": 40,
+   "engineering": 1,
+   "marketing": 5,
+   "tech": 14,
+   "finance": 16,
+   "sales": 2,
+   "retail": 5,
+   "legal": 1
+  },
+  "situation": {
+   "emp_active": 70,
+   "unemp": 50,
+   "returning": 24,
+   "emp_open": 25,
+   "student": 13
+  },
+  "education": {
+   "grad": 20,
+   "some": 44,
+   "bach": 62,
+   "assoc": 21,
+   "hs": 30,
+   "trade": 5
+  },
+  "salary_target": {
+   "lead:u80": 13,
+   "senior:u70": 13,
+   "director:u120": 3,
+   "entry:s45_55": 21,
+   "entry:s55_65": 13,
+   "lead:s80_100": 9,
+   "entry:s35_45": 15,
+   "mid:s50_65": 38,
+   "senior:s70_90": 17,
+   "mid:u50": 9,
+   "mid:s65_80": 13,
+   "entry:u35": 9,
+   "mid:s80_100": 3,
+   "lead:s100_130": 1,
+   "entry:o65": 2,
+   "mid:o100": 1,
+   "lead:s130_160": 1,
+   "senior:s90_110": 1
+  },
+  "salary_now": {
+   "pnts": 23,
+   "s65_80": 14,
+   "s50_65": 26,
+   "u35": 40,
+   "s35_50": 60,
+   "none": 11,
+   "s80_100": 6,
+   "s100_130": 2
+  },
+  "pay_type": {
+   "either": 97,
+   "hourly": 52,
+   "salary": 33
+  },
+  "raise_switch": {
+   "p5": 35,
+   "p20": 24,
+   "same": 45,
+   "p10": 32,
+   "p15": 24,
+   "o20": 22
+  },
+  "no_pay_listed": {
+   "less": 83,
+   "same": 89,
+   "skip": 10
+  },
+  "arrangement": {
+   "remote": 149,
+   "any": 26,
+   "hybrid": 7
+  },
+  "commute": {
+   "m30": 38,
+   "none": 97,
+   "m15": 17,
+   "m45": 18,
+   "m60": 7,
+   "o60": 5
+  },
+  "relocate": {
+   "no": 92,
+   "maybe": 82,
+   "yes": 8
+  },
+  "job_type": {
+   "full": 114,
+   "any": 60,
+   "part": 7,
+   "contract": 1
+  },
+  "factors": {
+   "stability": 70,
+   "pay": 93,
+   "growth": 65,
+   "people": 53,
+   "flex": 118,
+   "benefits": 32,
+   "schedule": 28,
+   "mission": 15
+  },
+  "benefit": {
+   "health": 55,
+   "flex": 83,
+   "pto": 22,
+   "retire": 13,
+   "training": 6,
+   "bonus": 3
+  },
+  "search_length": {
+   "m1_3": 47,
+   "new": 31,
+   "o12": 22,
+   "u1": 34,
+   "m3_6": 30,
+   "m6_12": 18
+  },
+  "apps_30": {
+   "a1_5": 55,
+   "a6_15": 54,
+   "a31_60": 21,
+   "o60": 14,
+   "a16_30": 35,
+   "none": 3
+  },
+  "interviews_30": {
+   "none": 102,
+   "i1": 25,
+   "i2_3": 37,
+   "i4_5": 15,
+   "i6p": 3
+  },
+  "no_reply": {
+   "quarter": 29,
+   "na": 9,
+   "all": 48,
+   "few": 37,
+   "half": 25,
+   "most": 34
+  },
+  "frustration": {
+   "silence": 93,
+   "fake": 46,
+   "fit": 21,
+   "long_forms": 9,
+   "few_jobs": 3,
+   "rounds": 7,
+   "no_pay": 3
+  },
+  "sources": {
+   "boards": 119,
+   "linkedin": 154,
+   "referral": 41,
+   "recruiter": 52,
+   "company": 101,
+   "search": 62,
+   "social": 43
+  },
+  "scam": {
+   "once": 16,
+   "many": 120,
+   "unsure": 29,
+   "no": 17
+  },
+  "process_length": {
+   "w8": 10,
+   "any": 57,
+   "w2": 60,
+   "w4": 31,
+   "w1": 24
+  },
+  "rounds": {
+   "r3": 75,
+   "none": 32,
+   "r4": 47,
+   "r2": 12,
+   "r5": 16
+  },
+  "ai_use": {
+   "no": 67,
+   "some": 86,
+   "plan": 8,
+   "often": 21
+  },
+  "ai_screen": {
+   "depends": 74,
+   "ok": 36,
+   "neutral": 51,
+   "not_ok": 21
+  },
+  "confidence": {
+   "some": 85,
+   "low": 19,
+   "very": 72,
+   "none": 6
+  },
+  "remote_cut": {
+   "p5": 76,
+   "o10": 8,
+   "no": 58,
+   "p10": 20,
+   "already": 20
+  }
+ },
+ "months": {
+  "2026-12": {
+   "completed_surveys": 182,
+   "partial_month": true,
+   "answers": {
+    "level": {
+     "lead": 24,
+     "senior": 31,
+     "director": 3,
+     "entry": 60,
+     "mid": 64
+    },
+    "years": {
+     "y11_15": 23,
+     "y16p": 53,
+     "y3_5": 35,
+     "y6_10": 32,
+     "u1": 16,
+     "y1_2": 23
+    },
+    "field": {
+     "hr": 7,
+     "admin": 59,
+     "education": 4,
+     "other": 9,
+     "health": 9,
+     "ops": 10,
+     "support": 40,
+     "engineering": 1,
+     "marketing": 5,
+     "tech": 14,
+     "finance": 16,
+     "sales": 2,
+     "retail": 5,
+     "legal": 1
+    },
+    "situation": {
+     "emp_active": 70,
+     "unemp": 50,
+     "returning": 24,
+     "emp_open": 25,
+     "student": 13
+    },
+    "education": {
+     "grad": 20,
+     "some": 44,
+     "bach": 62,
+     "assoc": 21,
+     "hs": 30,
+     "trade": 5
+    },
+    "salary_target": {
+     "lead:u80": 13,
+     "senior:u70": 13,
+     "director:u120": 3,
+     "entry:s45_55": 21,
+     "entry:s55_65": 13,
+     "lead:s80_100": 9,
+     "entry:s35_45": 15,
+     "mid:s50_65": 38,
+     "senior:s70_90": 17,
+     "mid:u50": 9,
+     "mid:s65_80": 13,
+     "entry:u35": 9,
+     "mid:s80_100": 3,
+     "lead:s100_130": 1,
+     "entry:o65": 2,
+     "mid:o100": 1,
+     "lead:s130_160": 1,
+     "senior:s90_110": 1
+    },
+    "salary_now": {
+     "pnts": 23,
+     "s65_80": 14,
+     "s50_65": 26,
+     "u35": 40,
+     "s35_50": 60,
+     "none": 11,
+     "s80_100": 6,
+     "s100_130": 2
+    },
+    "pay_type": {
+     "either": 97,
+     "hourly": 52,
+     "salary": 33
+    },
+    "raise_switch": {
+     "p5": 35,
+     "p20": 24,
+     "same": 45,
+     "p10": 32,
+     "p15": 24,
+     "o20": 22
+    },
+    "no_pay_listed": {
+     "less": 83,
+     "same": 89,
+     "skip": 10
+    },
+    "arrangement": {
+     "remote": 149,
+     "any": 26,
+     "hybrid": 7
+    },
+    "commute": {
+     "m30": 38,
+     "none": 97,
+     "m15": 17,
+     "m45": 18,
+     "m60": 7,
+     "o60": 5
+    },
+    "relocate": {
+     "no": 92,
+     "maybe": 82,
+     "yes": 8
+    },
+    "job_type": {
+     "full": 114,
+     "any": 60,
+     "part": 7,
+     "contract": 1
+    },
+    "factors": {
+     "stability": 70,
+     "pay": 93,
+     "growth": 65,
+     "people": 53,
+     "flex": 118,
+     "benefits": 32,
+     "schedule": 28,
+     "mission": 15
+    },
+    "benefit": {
+     "health": 55,
+     "flex": 83,
+     "pto": 22,
+     "retire": 13,
+     "training": 6,
+     "bonus": 3
+    },
+    "search_length": {
+     "m1_3": 47,
+     "new": 31,
+     "o12": 22,
+     "u1": 34,
+     "m3_6": 30,
+     "m6_12": 18
+    },
+    "apps_30": {
+     "a1_5": 55,
+     "a6_15": 54,
+     "a31_60": 21,
+     "o60": 14,
+     "a16_30": 35,
+     "none": 3
+    },
+    "interviews_30": {
+     "none": 102,
+     "i1": 25,
+     "i2_3": 37,
+     "i4_5": 15,
+     "i6p": 3
+    },
+    "no_reply": {
+     "quarter": 29,
+     "na": 9,
+     "all": 48,
+     "few": 37,
+     "half": 25,
+     "most": 34
+    },
+    "frustration": {
+     "silence": 93,
+     "fake": 46,
+     "fit": 21,
+     "long_forms": 9,
+     "few_jobs": 3,
+     "rounds": 7,
+     "no_pay": 3
+    },
+    "sources": {
+     "boards": 119,
+     "linkedin": 154,
+     "referral": 41,
+     "recruiter": 52,
+     "company": 101,
+     "search": 62,
+     "social": 43
+    },
+    "scam": {
+     "once": 16,
+     "many": 120,
+     "unsure": 29,
+     "no": 17
+    },
+    "process_length": {
+     "w8": 10,
+     "any": 57,
+     "w2": 60,
+     "w4": 31,
+     "w1": 24
+    },
+    "rounds": {
+     "r3": 75,
+     "none": 32,
+     "r4": 47,
+     "r2": 12,
+     "r5": 16
+    },
+    "ai_use": {
+     "no": 67,
+     "some": 86,
+     "plan": 8,
+     "often": 21
+    },
+    "ai_screen": {
+     "depends": 74,
+     "ok": 36,
+     "neutral": 51,
+     "not_ok": 21
+    },
+    "confidence": {
+     "some": 85,
+     "low": 19,
+     "very": 72,
+     "none": 6
+    },
+    "remote_cut": {
+     "p5": 76,
+     "o10": 8,
+     "no": 58,
+     "p10": 20,
+     "already": 20
+    }
+   }
+  }
+ }
+}
