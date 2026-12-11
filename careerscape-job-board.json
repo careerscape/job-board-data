@@ -3,82 +3,106 @@
  "publisher": "Careerscape",
  "source": "https://cs-recruiters.com/",
  "home": "https://data.cs-recruiters.com/dataset/",
- "generated": "2026-12-04T07:58:29Z",
+ "generated": "2026-12-11T07:38:10Z",
  "licence": "CC BY 4.0",
  "months": {
   "2026-12": {
-   "as_of": "2026-12-04T07:58:29Z",
+   "as_of": "2026-12-11T07:38:10Z",
    "open_jobs": [
     {
      "dimension": "all",
      "value": "All open jobs",
-     "open_jobs": 100,
-     "jobs_listing_pay": 98,
-     "median_hourly_pay_usd": 26.5,
-     "median_yearly_pay_usd": 95000
+     "open_jobs": 139,
+     "jobs_listing_pay": 137,
+     "median_hourly_pay_usd": 28.0,
+     "median_yearly_pay_usd": 88000
+    },
+    {
+     "dimension": "field",
+     "value": "Information Technology",
+     "open_jobs": 28,
+     "jobs_listing_pay": 27,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": 185000
+    },
+    {
+     "dimension": "field",
+     "value": "Healthcare",
+     "open_jobs": 19,
+     "jobs_listing_pay": 19,
+     "median_hourly_pay_usd": 32.0,
+     "median_yearly_pay_usd": 77750
     },
     {
      "dimension": "field",
      "value": "Accounting & Finance",
      "open_jobs": 17,
      "jobs_listing_pay": 17,
-     "median_hourly_pay_usd": 30.0,
-     "median_yearly_pay_usd": 113750
-    },
-    {
-     "dimension": "field",
-     "value": "Healthcare",
-     "open_jobs": 16,
-     "jobs_listing_pay": 16,
-     "median_hourly_pay_usd": 25.0,
-     "median_yearly_pay_usd": 76500
-    },
-    {
-     "dimension": "field",
-     "value": "Information Technology",
-     "open_jobs": 10,
-     "jobs_listing_pay": 9,
-     "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": 190000
-    },
-    {
-     "dimension": "field",
-     "value": "Operations",
-     "open_jobs": 9,
-     "jobs_listing_pay": 9,
-     "median_hourly_pay_usd": 27.0,
+     "median_hourly_pay_usd": 29.5,
      "median_yearly_pay_usd": 88000
     },
     {
      "dimension": "field",
-     "value": "Engineering",
-     "open_jobs": 7,
-     "jobs_listing_pay": 7,
+     "value": "Operations",
+     "open_jobs": 15,
+     "jobs_listing_pay": 15,
      "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": 100000
-    },
-    {
-     "dimension": "field",
-     "value": "Environmental",
-     "open_jobs": 5,
-     "jobs_listing_pay": 5,
-     "median_hourly_pay_usd": 20.5,
-     "median_yearly_pay_usd": null
+     "median_yearly_pay_usd": 70000
     },
     {
      "dimension": "field",
      "value": "Manufacturing",
-     "open_jobs": 5,
-     "jobs_listing_pay": 5,
+     "open_jobs": 8,
+     "jobs_listing_pay": 8,
      "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": 90750
+     "median_yearly_pay_usd": 70000
+    },
+    {
+     "dimension": "field",
+     "value": "Engineering",
+     "open_jobs": 6,
+     "jobs_listing_pay": 6,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": 197500
+    },
+    {
+     "dimension": "field",
+     "value": "Sales",
+     "open_jobs": 6,
+     "jobs_listing_pay": 6,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": 95000
     },
     {
      "dimension": "field",
      "value": "Marketing & Advertising",
      "open_jobs": 5,
      "jobs_listing_pay": 5,
-     "median_hourly_pay_usd": 21.25,
+     "median_hourly_pay_usd": 25.0,
+     "median_yearly_pay_usd": null
+    },
+    {
+     "dimension": "field",
+     "value": "Administrative & Clerical",
+     "open_jobs": 4,
+     "jobs_listing_pay": 4,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": null
+    },
+    {
+     "dimension": "field",
+     "value": "Consulting",
+     "open_jobs": 4,
+     "jobs_listing_pay": 4,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": 104500
+    },
+    {
+     "dimension": "field",
+     "value": "Environmental",
+     "open_jobs": 4,
+     "jobs_listing_pay": 4,
+     "median_hourly_pay_usd": null,
      "median_yearly_pay_usd": null
     },
     {
@@ -86,16 +110,24 @@
      "value": "Human Resources",
      "open_jobs": 4,
      "jobs_listing_pay": 4,
-     "median_hourly_pay_usd": 29.0,
+     "median_hourly_pay_usd": null,
      "median_yearly_pay_usd": null
     },
     {
      "dimension": "field",
-     "value": "Sales",
-     "open_jobs": 4,
-     "jobs_listing_pay": 4,
+     "value": "Biotechnology",
+     "open_jobs": 3,
+     "jobs_listing_pay": 3,
      "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": 122500
+     "median_yearly_pay_usd": null
+    },
+    {
+     "dimension": "field",
+     "value": "Design",
+     "open_jobs": 3,
+     "jobs_listing_pay": 3,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": null
     },
     {
      "dimension": "field",
@@ -103,35 +135,11 @@
      "open_jobs": 3,
      "jobs_listing_pay": 3,
      "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": null
+     "median_yearly_pay_usd": 95000
     },
     {
      "dimension": "field",
-     "value": "Pharmaceutical",
-     "open_jobs": 3,
-     "jobs_listing_pay": 3,
-     "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": 88000
-    },
-    {
-     "dimension": "field",
-     "value": "Administrative & Clerical",
-     "open_jobs": 2,
-     "jobs_listing_pay": 2,
-     "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": null
-    },
-    {
-     "dimension": "field",
-     "value": "Biotechnology",
-     "open_jobs": 2,
-     "jobs_listing_pay": 2,
-     "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": null
-    },
-    {
-     "dimension": "field",
-     "value": "Hospitality & Tourism",
+     "value": "Customer Service",
      "open_jobs": 2,
      "jobs_listing_pay": 2,
      "median_hourly_pay_usd": null,
@@ -147,23 +155,15 @@
     },
     {
      "dimension": "field",
-     "value": "Consulting",
-     "open_jobs": 1,
-     "jobs_listing_pay": 1,
+     "value": "Pharmaceutical",
+     "open_jobs": 2,
+     "jobs_listing_pay": 2,
      "median_hourly_pay_usd": null,
      "median_yearly_pay_usd": null
     },
     {
      "dimension": "field",
-     "value": "Customer Service",
-     "open_jobs": 1,
-     "jobs_listing_pay": 1,
-     "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": null
-    },
-    {
-     "dimension": "field",
-     "value": "Design",
+     "value": "Construction & Real Estate",
      "open_jobs": 1,
      "jobs_listing_pay": 1,
      "median_hourly_pay_usd": null,
@@ -178,72 +178,120 @@
      "median_yearly_pay_usd": null
     },
     {
-     "dimension": "state",
-     "value": "Pennsylvania",
-     "open_jobs": 28,
-     "jobs_listing_pay": 28,
-     "median_hourly_pay_usd": 27.0,
-     "median_yearly_pay_usd": 88000
-    },
-    {
-     "dimension": "state",
-     "value": "Massachusetts",
-     "open_jobs": 16,
-     "jobs_listing_pay": 16,
-     "median_hourly_pay_usd": 32.75,
-     "median_yearly_pay_usd": 92750
-    },
-    {
-     "dimension": "state",
-     "value": "New York",
-     "open_jobs": 16,
-     "jobs_listing_pay": 16,
-     "median_hourly_pay_usd": 25.0,
-     "median_yearly_pay_usd": 142500
-    },
-    {
-     "dimension": "state",
-     "value": "New Jersey",
-     "open_jobs": 11,
-     "jobs_listing_pay": 11,
-     "median_hourly_pay_usd": 24.5,
-     "median_yearly_pay_usd": 88000
-    },
-    {
-     "dimension": "state",
-     "value": "Texas",
-     "open_jobs": 9,
-     "jobs_listing_pay": 9,
-     "median_hourly_pay_usd": 24.5,
+     "dimension": "field",
+     "value": "Fashion & Beauty",
+     "open_jobs": 1,
+     "jobs_listing_pay": 1,
+     "median_hourly_pay_usd": null,
      "median_yearly_pay_usd": null
     },
     {
-     "dimension": "state",
-     "value": "Not stated",
-     "open_jobs": 6,
-     "jobs_listing_pay": 4,
+     "dimension": "field",
+     "value": "Hospitality & Tourism",
+     "open_jobs": 1,
+     "jobs_listing_pay": 1,
      "median_hourly_pay_usd": null,
      "median_yearly_pay_usd": null
     },
     {
      "dimension": "state",
-     "value": "Connecticut",
-     "open_jobs": 5,
-     "jobs_listing_pay": 5,
-     "median_hourly_pay_usd": 20.0,
-     "median_yearly_pay_usd": null
+     "value": "Pennsylvania",
+     "open_jobs": 22,
+     "jobs_listing_pay": 22,
+     "median_hourly_pay_usd": 29.0,
+     "median_yearly_pay_usd": 91000
+    },
+    {
+     "dimension": "state",
+     "value": "New York",
+     "open_jobs": 21,
+     "jobs_listing_pay": 21,
+     "median_hourly_pay_usd": 28.0,
+     "median_yearly_pay_usd": 117500
+    },
+    {
+     "dimension": "state",
+     "value": "Massachusetts",
+     "open_jobs": 18,
+     "jobs_listing_pay": 18,
+     "median_hourly_pay_usd": 32.75,
+     "median_yearly_pay_usd": 92750
+    },
+    {
+     "dimension": "state",
+     "value": "Texas",
+     "open_jobs": 15,
+     "jobs_listing_pay": 15,
+     "median_hourly_pay_usd": 24.5,
+     "median_yearly_pay_usd": 103000
+    },
+    {
+     "dimension": "state",
+     "value": "Not stated",
+     "open_jobs": 11,
+     "jobs_listing_pay": 9,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": 57000
     },
     {
      "dimension": "state",
      "value": "California",
-     "open_jobs": 4,
-     "jobs_listing_pay": 4,
+     "open_jobs": 10,
+     "jobs_listing_pay": 10,
      "median_hourly_pay_usd": 26.5,
-     "median_yearly_pay_usd": null
+     "median_yearly_pay_usd": 127500
+    },
+    {
+     "dimension": "state",
+     "value": "New Jersey",
+     "open_jobs": 7,
+     "jobs_listing_pay": 7,
+     "median_hourly_pay_usd": 22.0,
+     "median_yearly_pay_usd": 85000
+    },
+    {
+     "dimension": "state",
+     "value": "Connecticut",
+     "open_jobs": 6,
+     "jobs_listing_pay": 6,
+     "median_hourly_pay_usd": 32.0,
+     "median_yearly_pay_usd": 76500
+    },
+    {
+     "dimension": "state",
+     "value": "Ohio",
+     "open_jobs": 5,
+     "jobs_listing_pay": 5,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": 65000
     },
     {
      "dimension": "state",
      "value": "Florida",
+     "open_jobs": 4,
+     "jobs_listing_pay": 4,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": 218750
+    },
+    {
+     "dimension": "state",
+     "value": "Georgia",
+     "open_jobs": 4,
+     "jobs_listing_pay": 4,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": 65000
+    },
+    {
+     "dimension": "state",
+     "value": "Virginia",
+     "open_jobs": 4,
+     "jobs_listing_pay": 4,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": 183750
+    },
+    {
+     "dimension": "state",
+     "value": "Arizona",
      "open_jobs": 2,
      "jobs_listing_pay": 2,
      "median_hourly_pay_usd": null,
@@ -251,7 +299,15 @@
     },
     {
      "dimension": "state",
-     "value": "Virginia",
+     "value": "Delaware",
+     "open_jobs": 2,
+     "jobs_listing_pay": 2,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": null
+    },
+    {
+     "dimension": "state",
+     "value": "New Hampshire",
      "open_jobs": 2,
      "jobs_listing_pay": 2,
      "median_hourly_pay_usd": null,
@@ -266,67 +322,107 @@
      "median_yearly_pay_usd": null
     },
     {
+     "dimension": "state",
+     "value": "Illinois",
+     "open_jobs": 1,
+     "jobs_listing_pay": 1,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": null
+    },
+    {
+     "dimension": "state",
+     "value": "Indiana",
+     "open_jobs": 1,
+     "jobs_listing_pay": 1,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": null
+    },
+    {
+     "dimension": "state",
+     "value": "Iowa",
+     "open_jobs": 1,
+     "jobs_listing_pay": 1,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": null
+    },
+    {
+     "dimension": "state",
+     "value": "North Carolina",
+     "open_jobs": 1,
+     "jobs_listing_pay": 1,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": null
+    },
+    {
+     "dimension": "state",
+     "value": "Washington",
+     "open_jobs": 1,
+     "jobs_listing_pay": 1,
+     "median_hourly_pay_usd": null,
+     "median_yearly_pay_usd": null
+    },
+    {
      "dimension": "workplace",
      "value": "On-site",
-     "open_jobs": 75,
-     "jobs_listing_pay": 75,
-     "median_hourly_pay_usd": 26.0,
-     "median_yearly_pay_usd": 89000
+     "open_jobs": 74,
+     "jobs_listing_pay": 74,
+     "median_hourly_pay_usd": 25.75,
+     "median_yearly_pay_usd": 88000
     },
     {
      "dimension": "workplace",
      "value": "Hybrid",
-     "open_jobs": 19,
-     "jobs_listing_pay": 19,
-     "median_hourly_pay_usd": 30.0,
-     "median_yearly_pay_usd": 103750
+     "open_jobs": 54,
+     "jobs_listing_pay": 54,
+     "median_hourly_pay_usd": 32.0,
+     "median_yearly_pay_usd": 97500
     },
     {
      "dimension": "workplace",
      "value": "Remote",
-     "open_jobs": 6,
-     "jobs_listing_pay": 4,
+     "open_jobs": 11,
+     "jobs_listing_pay": 9,
      "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": null
+     "median_yearly_pay_usd": 57000
     },
     {
      "dimension": "job_type",
      "value": "Full-time",
-     "open_jobs": 47,
-     "jobs_listing_pay": 45,
+     "open_jobs": 94,
+     "jobs_listing_pay": 92,
      "median_hourly_pay_usd": null,
-     "median_yearly_pay_usd": 93500
+     "median_yearly_pay_usd": 88000
     },
     {
      "dimension": "job_type",
      "value": "Part-time",
-     "open_jobs": 19,
-     "jobs_listing_pay": 19,
-     "median_hourly_pay_usd": 27.0,
-     "median_yearly_pay_usd": null
-    },
-    {
-     "dimension": "job_type",
-     "value": "Temporary",
-     "open_jobs": 12,
-     "jobs_listing_pay": 12,
-     "median_hourly_pay_usd": 26.25,
+     "open_jobs": 17,
+     "jobs_listing_pay": 17,
+     "median_hourly_pay_usd": 28.0,
      "median_yearly_pay_usd": null
     },
     {
      "dimension": "job_type",
      "value": "Contract",
-     "open_jobs": 11,
-     "jobs_listing_pay": 11,
-     "median_hourly_pay_usd": 43.5,
-     "median_yearly_pay_usd": 95000
+     "open_jobs": 10,
+     "jobs_listing_pay": 10,
+     "median_hourly_pay_usd": 37.5,
+     "median_yearly_pay_usd": 87000
+    },
+    {
+     "dimension": "job_type",
+     "value": "Temporary",
+     "open_jobs": 9,
+     "jobs_listing_pay": 9,
+     "median_hourly_pay_usd": 29.0,
+     "median_yearly_pay_usd": null
     },
     {
      "dimension": "job_type",
      "value": "Internship",
-     "open_jobs": 9,
-     "jobs_listing_pay": 9,
-     "median_hourly_pay_usd": 22.5,
+     "open_jobs": 7,
+     "jobs_listing_pay": 7,
+     "median_hourly_pay_usd": 23.0,
      "median_yearly_pay_usd": null
     },
     {
@@ -341,208 +437,208 @@
    "applications_by_field": [
     {
      "field": "Administrative & Clerical",
-     "applications_last_12_months": 432685,
-     "share_percent": 39
+     "applications_last_12_months": 445174,
+     "share_percent": 38.9
     },
     {
      "field": "Customer Service",
-     "applications_last_12_months": 218793,
-     "share_percent": 19.7
+     "applications_last_12_months": 227559,
+     "share_percent": 19.9
     },
     {
      "field": "Information Technology",
-     "applications_last_12_months": 143419,
-     "share_percent": 12.9
+     "applications_last_12_months": 146366,
+     "share_percent": 12.8
     },
     {
      "field": "Human Resources",
-     "applications_last_12_months": 91327,
-     "share_percent": 8.2
+     "applications_last_12_months": 94656,
+     "share_percent": 8.3
     },
     {
      "field": "Operations",
-     "applications_last_12_months": 59913,
-     "share_percent": 5.4
+     "applications_last_12_months": 60708,
+     "share_percent": 5.3
     },
     {
      "field": "Accounting & Finance",
-     "applications_last_12_months": 42000,
-     "share_percent": 3.8
+     "applications_last_12_months": 44230,
+     "share_percent": 3.9
     },
     {
      "field": "Healthcare",
-     "applications_last_12_months": 23659,
+     "applications_last_12_months": 23828,
      "share_percent": 2.1
     },
     {
      "field": "Sales",
-     "applications_last_12_months": 21549,
+     "applications_last_12_months": 21580,
      "share_percent": 1.9
     },
     {
      "field": "Marketing & Advertising",
-     "applications_last_12_months": 19576,
-     "share_percent": 1.8
-    },
-    {
-     "field": "Construction & Real Estate",
-     "applications_last_12_months": 7719,
-     "share_percent": 0.7
+     "applications_last_12_months": 19702,
+     "share_percent": 1.7
     },
     {
      "field": "Entertainment & Media",
-     "applications_last_12_months": 7694,
+     "applications_last_12_months": 8758,
+     "share_percent": 0.8
+    },
+    {
+     "field": "Construction & Real Estate",
+     "applications_last_12_months": 7727,
      "share_percent": 0.7
     },
     {
-     "field": "Design",
-     "applications_last_12_months": 6225,
+     "field": "Consulting",
+     "applications_last_12_months": 6741,
      "share_percent": 0.6
     },
     {
-     "field": "Consulting",
-     "applications_last_12_months": 5617,
-     "share_percent": 0.5
+     "field": "Design",
+     "applications_last_12_months": 6676,
+     "share_percent": 0.6
     },
     {
      "field": "Other",
-     "applications_last_12_months": 29004,
+     "applications_last_12_months": 30211,
      "share_percent": 2.6
     }
    ],
    "applications_by_state": [
     {
      "state": "Texas",
-     "applications_last_12_months": 344168,
-     "share_percent": 31
+     "applications_last_12_months": 362682,
+     "share_percent": 31.7
     },
     {
      "state": "New York",
-     "applications_last_12_months": 341843,
-     "share_percent": 30.8
+     "applications_last_12_months": 356443,
+     "share_percent": 31.2
     },
     {
      "state": "Massachusetts",
-     "applications_last_12_months": 72329,
-     "share_percent": 6.5
+     "applications_last_12_months": 72364,
+     "share_percent": 6.3
     },
     {
      "state": "California",
-     "applications_last_12_months": 62653,
-     "share_percent": 5.6
+     "applications_last_12_months": 63375,
+     "share_percent": 5.5
     },
     {
      "state": "Florida",
-     "applications_last_12_months": 39981,
-     "share_percent": 3.6
-    },
-    {
-     "state": "Illinois",
-     "applications_last_12_months": 39135,
+     "applications_last_12_months": 40114,
      "share_percent": 3.5
     },
     {
+     "state": "Illinois",
+     "applications_last_12_months": 39153,
+     "share_percent": 3.4
+    },
+    {
      "state": "Connecticut",
-     "applications_last_12_months": 31596,
+     "applications_last_12_months": 31740,
      "share_percent": 2.8
     },
     {
      "state": "New Mexico",
-     "applications_last_12_months": 29505,
-     "share_percent": 2.7
-    },
-    {
-     "state": "Washington",
-     "applications_last_12_months": 21230,
-     "share_percent": 1.9
+     "applications_last_12_months": 29512,
+     "share_percent": 2.6
     },
     {
      "state": "Georgia",
-     "applications_last_12_months": 21110,
+     "applications_last_12_months": 21481,
      "share_percent": 1.9
     },
     {
-     "state": "North Carolina",
-     "applications_last_12_months": 18013,
-     "share_percent": 1.6
+     "state": "Washington",
+     "applications_last_12_months": 21227,
+     "share_percent": 1.9
     },
     {
      "state": "New Jersey",
-     "applications_last_12_months": 17923,
+     "applications_last_12_months": 18019,
+     "share_percent": 1.6
+    },
+    {
+     "state": "North Carolina",
+     "applications_last_12_months": 18016,
      "share_percent": 1.6
     },
     {
      "state": "Virginia",
-     "applications_last_12_months": 10229,
+     "applications_last_12_months": 10231,
      "share_percent": 0.9
     },
     {
      "state": "Ohio",
-     "applications_last_12_months": 6756,
+     "applications_last_12_months": 6764,
      "share_percent": 0.6
     },
     {
      "state": "Arizona",
-     "applications_last_12_months": 6693,
+     "applications_last_12_months": 6727,
      "share_percent": 0.6
     },
     {
      "state": "Other",
-     "applications_last_12_months": 46016,
-     "share_percent": 4.1
+     "applications_last_12_months": 46068,
+     "share_percent": 4
     }
    ],
    "totals": [
     {
      "metric": "open_jobs",
-     "value": 100
+     "value": 139
     },
     {
      "metric": "applications_last_30_days",
-     "value": 164178
+     "value": 149230
     },
     {
      "metric": "applications_last_90_days",
-     "value": 479189
+     "value": 472641
     },
     {
      "metric": "applications_last_12_months",
-     "value": 1109180
+     "value": 1143916
     },
     {
      "metric": "jobs_that_received_applications_last_12_months",
-     "value": 1255
+     "value": 1284
     },
     {
      "metric": "visitors_last_30_days",
-     "value": 312676
+     "value": 316122
     },
     {
      "metric": "sessions_last_30_days",
-     "value": 483401
+     "value": 474210
     },
     {
      "metric": "page_views_last_30_days",
-     "value": 862009
+     "value": 866649
     },
     {
      "metric": "visitors_last_90_days",
-     "value": 811859
+     "value": 822926
     },
     {
      "metric": "sessions_last_90_days",
-     "value": 1364557
+     "value": 1357154
     },
     {
      "metric": "page_views_last_90_days",
-     "value": 2310081
+     "value": 2363783
     },
     {
      "metric": "visitors_per_week_13_week_average",
-     "value": 75666
+     "value": 80101
     }
    ],
-   "through": "2026-12-03"
+   "through": "2026-12-10"
   }
  }
 }
