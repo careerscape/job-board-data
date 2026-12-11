@@ -1,0 +1,76 @@
+{
+ "name": "Careerscape site traffic",
+ "source": "Google Analytics Data API, property 487053030 (cs-recruiters.com)",
+ "check_against": "https://datastudio.google.com/reporting/0d143180-c07b-40b2-a09a-63f560861a66",
+ "note": "Copied from Google Analytics once a day. To check any figure, open the live Google-hosted report at check_against.",
+ "generated": "2026-12-10T09:20:08Z",
+ "last_28_days": {
+  "visitors": 300346,
+  "sessions": 443614,
+  "page_views": 807887
+ },
+ "last_28_days_by_device": [
+  {
+   "device": "mobile",
+   "visitors": 190791,
+   "sessions": 272171,
+   "page_views": 464501
+  },
+  {
+   "device": "desktop",
+   "visitors": 110964,
+   "sessions": 173218,
+   "page_views": 339039
+  },
+  {
+   "device": "tablet",
+   "visitors": 1361,
+   "sessions": 2020,
+   "page_views": 4218
+  },
+  {
+   "device": "smart tv",
+   "visitors": 129,
+   "sessions": 129,
+   "page_views": 129
+  }
+ ],
+ "by_month": [
+  {
+   "month": "2026-07",
+   "visitors": 150934,
+   "sessions": 210376,
+   "page_views": 342022
+  },
+  {
+   "month": "2026-08",
+   "visitors": 325798,
+   "sessions": 495615,
+   "page_views": 831689
+  },
+  {
+   "month": "2026-09",
+   "visitors": 283406,
+   "sessions": 443142,
+   "page_views": 711608
+  },
+  {
+   "month": "2026-10",
+   "visitors": 291089,
+   "sessions": 442986,
+   "page_views": 750317
+  },
+  {
+   "month": "2026-11",
+   "visitors": 284559,
+   "sessions": 448285,
+   "page_views": 770627
+  },
+  {
+   "month": "2026-12",
+   "visitors": 152294,
+   "sessions": 195861,
+   "page_views": 394430
+  }
+ ]
+}
