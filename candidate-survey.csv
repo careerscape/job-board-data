@@ -1,0 +1,369 @@
+month,completed_surveys,question_id,question,answer,responses,share_percent
+2026-12,182,level,What level would you consider yourself in your field?,Entry level,60,33.0
+2026-12,182,level,What level would you consider yourself in your field?,Mid level,64,35.2
+2026-12,182,level,What level would you consider yourself in your field?,Senior,31,17.0
+2026-12,182,level,What level would you consider yourself in your field?,Lead or manager,24,13.2
+2026-12,182,level,What level would you consider yourself in your field?,Director or above,3,1.6
+2026-12,182,years,How many years of work experience do you have?,Less than 1,16,8.8
+2026-12,182,years,How many years of work experience do you have?,1 to 2,23,12.6
+2026-12,182,years,How many years of work experience do you have?,3 to 5,35,19.2
+2026-12,182,years,How many years of work experience do you have?,6 to 10,32,17.6
+2026-12,182,years,How many years of work experience do you have?,11 to 15,23,12.6
+2026-12,182,years,How many years of work experience do you have?,16 or more,53,29.1
+2026-12,182,field,"Which field do you work in, or want to work in?",Customer service and support,40,22.0
+2026-12,182,field,"Which field do you work in, or want to work in?",Administrative and office,59,32.4
+2026-12,182,field,"Which field do you work in, or want to work in?",Accounting and finance,16,8.8
+2026-12,182,field,"Which field do you work in, or want to work in?",Healthcare,9,4.9
+2026-12,182,field,"Which field do you work in, or want to work in?",Technology and IT,14,7.7
+2026-12,182,field,"Which field do you work in, or want to work in?",Sales,2,1.1
+2026-12,182,field,"Which field do you work in, or want to work in?",Marketing,5,2.7
+2026-12,182,field,"Which field do you work in, or want to work in?",Human resources,7,3.8
+2026-12,182,field,"Which field do you work in, or want to work in?",Operations and logistics,10,5.5
+2026-12,182,field,"Which field do you work in, or want to work in?",Education,4,2.2
+2026-12,182,field,"Which field do you work in, or want to work in?",Engineering,1,0.5
+2026-12,182,field,"Which field do you work in, or want to work in?",Legal,1,0.5
+2026-12,182,field,"Which field do you work in, or want to work in?",Skilled trades and manufacturing,0,0.0
+2026-12,182,field,"Which field do you work in, or want to work in?",Hospitality and retail,5,2.7
+2026-12,182,field,"Which field do you work in, or want to work in?",Something else,9,4.9
+2026-12,182,situation,Which best describes you right now?,Employed and actively looking,70,38.5
+2026-12,182,situation,Which best describes you right now?,Employed and open to offers,25,13.7
+2026-12,182,situation,Which best describes you right now?,Not working and looking,50,27.5
+2026-12,182,situation,Which best describes you right now?,Student or recent graduate,13,7.1
+2026-12,182,situation,Which best describes you right now?,Returning to work after a break,24,13.2
+2026-12,182,education,What is your highest level of education?,High school or GED,30,16.5
+2026-12,182,education,What is your highest level of education?,Some college,44,24.2
+2026-12,182,education,What is your highest level of education?,Associate degree,21,11.5
+2026-12,182,education,What is your highest level of education?,Bachelor's degree,62,34.1
+2026-12,182,education,What is your highest level of education?,Master's degree or higher,20,11.0
+2026-12,182,education,What is your highest level of education?,Trade or vocational certificate,5,2.7
+2026-12,182,salary_target,What yearly salary range are you looking for?,Entry level: Under $35k,9,4.9
+2026-12,182,salary_target,What yearly salary range are you looking for?,Entry level: $35k to $45k,15,8.2
+2026-12,182,salary_target,What yearly salary range are you looking for?,Entry level: $45k to $55k,21,11.5
+2026-12,182,salary_target,What yearly salary range are you looking for?,Entry level: $55k to $65k,13,7.1
+2026-12,182,salary_target,What yearly salary range are you looking for?,Entry level: Over $65k,2,1.1
+2026-12,182,salary_target,What yearly salary range are you looking for?,Mid level: Under $50k,9,4.9
+2026-12,182,salary_target,What yearly salary range are you looking for?,Mid level: $50k to $65k,38,20.9
+2026-12,182,salary_target,What yearly salary range are you looking for?,Mid level: $65k to $80k,13,7.1
+2026-12,182,salary_target,What yearly salary range are you looking for?,Mid level: $80k to $100k,3,1.6
+2026-12,182,salary_target,What yearly salary range are you looking for?,Mid level: Over $100k,1,0.5
+2026-12,182,salary_target,What yearly salary range are you looking for?,Senior: Under $70k,13,7.1
+2026-12,182,salary_target,What yearly salary range are you looking for?,Senior: $70k to $90k,17,9.3
+2026-12,182,salary_target,What yearly salary range are you looking for?,Senior: $90k to $110k,1,0.5
+2026-12,182,salary_target,What yearly salary range are you looking for?,Senior: $110k to $140k,0,0.0
+2026-12,182,salary_target,What yearly salary range are you looking for?,Senior: Over $140k,0,0.0
+2026-12,182,salary_target,What yearly salary range are you looking for?,Lead or manager: Under $80k,13,7.1
+2026-12,182,salary_target,What yearly salary range are you looking for?,Lead or manager: $80k to $100k,9,4.9
+2026-12,182,salary_target,What yearly salary range are you looking for?,Lead or manager: $100k to $130k,1,0.5
+2026-12,182,salary_target,What yearly salary range are you looking for?,Lead or manager: $130k to $160k,1,0.5
+2026-12,182,salary_target,What yearly salary range are you looking for?,Lead or manager: Over $160k,0,0.0
+2026-12,182,salary_target,What yearly salary range are you looking for?,Director or above: Under $120k,3,1.6
+2026-12,182,salary_target,What yearly salary range are you looking for?,Director or above: $120k to $150k,0,0.0
+2026-12,182,salary_target,What yearly salary range are you looking for?,Director or above: $150k to $200k,0,0.0
+2026-12,182,salary_target,What yearly salary range are you looking for?,Director or above: $200k to $250k,0,0.0
+2026-12,182,salary_target,What yearly salary range are you looking for?,Director or above: Over $250k,0,0.0
+2026-12,182,salary_now,What is your current or most recent yearly pay?,I have not had a paid job yet,11,6.0
+2026-12,182,salary_now,What is your current or most recent yearly pay?,Under $35k,40,22.0
+2026-12,182,salary_now,What is your current or most recent yearly pay?,$35k to $50k,60,33.0
+2026-12,182,salary_now,What is your current or most recent yearly pay?,$50k to $65k,26,14.3
+2026-12,182,salary_now,What is your current or most recent yearly pay?,$65k to $80k,14,7.7
+2026-12,182,salary_now,What is your current or most recent yearly pay?,$80k to $100k,6,3.3
+2026-12,182,salary_now,What is your current or most recent yearly pay?,$100k to $130k,2,1.1
+2026-12,182,salary_now,What is your current or most recent yearly pay?,$130k to $160k,0,0.0
+2026-12,182,salary_now,What is your current or most recent yearly pay?,Over $160k,0,0.0
+2026-12,182,salary_now,What is your current or most recent yearly pay?,Prefer not to say,23,12.6
+2026-12,182,pay_type,Would you rather be paid hourly or by salary?,Hourly,52,28.6
+2026-12,182,pay_type,Would you rather be paid hourly or by salary?,Salary,33,18.1
+2026-12,182,pay_type,Would you rather be paid hourly or by salary?,No preference,97,53.3
+2026-12,182,raise_switch,What is the smallest raise that would make you change jobs?,I would move for the same pay,45,24.7
+2026-12,182,raise_switch,What is the smallest raise that would make you change jobs?,About 5%,35,19.2
+2026-12,182,raise_switch,What is the smallest raise that would make you change jobs?,About 10%,32,17.6
+2026-12,182,raise_switch,What is the smallest raise that would make you change jobs?,About 15%,24,13.2
+2026-12,182,raise_switch,What is the smallest raise that would make you change jobs?,About 20%,24,13.2
+2026-12,182,raise_switch,What is the smallest raise that would make you change jobs?,More than 20%,22,12.1
+2026-12,182,no_pay_listed,"When a job post does not list the pay, what do you do?",I do not apply,10,5.5
+2026-12,182,no_pay_listed,"When a job post does not list the pay, what do you do?",I am less likely to apply,83,45.6
+2026-12,182,no_pay_listed,"When a job post does not list the pay, what do you do?",It does not change anything,89,48.9
+2026-12,182,arrangement,Where do you want to work?,Remote only,149,81.9
+2026-12,182,arrangement,Where do you want to work?,Hybrid,7,3.8
+2026-12,182,arrangement,Where do you want to work?,On site,0,0.0
+2026-12,182,arrangement,Where do you want to work?,No preference,26,14.3
+2026-12,182,commute,What is the longest one-way commute you would accept?,"None, I only want remote work",97,53.3
+2026-12,182,commute,What is the longest one-way commute you would accept?,Up to 15 minutes,17,9.3
+2026-12,182,commute,What is the longest one-way commute you would accept?,Up to 30 minutes,38,20.9
+2026-12,182,commute,What is the longest one-way commute you would accept?,Up to 45 minutes,18,9.9
+2026-12,182,commute,What is the longest one-way commute you would accept?,Up to an hour,7,3.8
+2026-12,182,commute,What is the longest one-way commute you would accept?,More than an hour,5,2.7
+2026-12,182,relocate,Would you move for a job?,Yes,8,4.4
+2026-12,182,relocate,Would you move for a job?,"Yes, for the right offer",82,45.1
+2026-12,182,relocate,Would you move for a job?,No,92,50.5
+2026-12,182,job_type,What kind of work are you looking for?,Full time,114,62.6
+2026-12,182,job_type,What kind of work are you looking for?,Part time,7,3.8
+2026-12,182,job_type,What kind of work are you looking for?,Contract or temporary,1,0.5
+2026-12,182,job_type,What kind of work are you looking for?,Any of these,60,33.0
+2026-12,182,factors,What matters most when you choose a job? Pick up to three.,Pay,93,51.1
+2026-12,182,factors,What matters most when you choose a job? Pick up to three.,Remote or flexible work,118,64.8
+2026-12,182,factors,What matters most when you choose a job? Pick up to three.,Career growth,65,35.7
+2026-12,182,factors,What matters most when you choose a job? Pick up to three.,Job stability,70,38.5
+2026-12,182,factors,What matters most when you choose a job? Pick up to three.,Benefits,32,17.6
+2026-12,182,factors,What matters most when you choose a job? Pick up to three.,A good manager and team,53,29.1
+2026-12,182,factors,What matters most when you choose a job? Pick up to three.,What the company does,15,8.2
+2026-12,182,factors,What matters most when you choose a job? Pick up to three.,The schedule,28,15.4
+2026-12,182,benefit,Which benefit matters most to you?,Health insurance,55,30.2
+2026-12,182,benefit,Which benefit matters most to you?,Paid time off,22,12.1
+2026-12,182,benefit,Which benefit matters most to you?,Retirement plan with a match,13,7.1
+2026-12,182,benefit,Which benefit matters most to you?,Remote or flexible work,83,45.6
+2026-12,182,benefit,Which benefit matters most to you?,Bonus,3,1.6
+2026-12,182,benefit,Which benefit matters most to you?,Training or tuition help,6,3.3
+2026-12,182,benefit,Which benefit matters most to you?,Parental leave,0,0.0
+2026-12,182,search_length,How long have you been looking?,I just started,31,17.0
+2026-12,182,search_length,How long have you been looking?,Less than a month,34,18.7
+2026-12,182,search_length,How long have you been looking?,1 to 3 months,47,25.8
+2026-12,182,search_length,How long have you been looking?,3 to 6 months,30,16.5
+2026-12,182,search_length,How long have you been looking?,6 to 12 months,18,9.9
+2026-12,182,search_length,How long have you been looking?,More than a year,22,12.1
+2026-12,182,apps_30,How many jobs have you applied to in the last 30 days?,None,3,1.6
+2026-12,182,apps_30,How many jobs have you applied to in the last 30 days?,1 to 5,55,30.2
+2026-12,182,apps_30,How many jobs have you applied to in the last 30 days?,6 to 15,54,29.7
+2026-12,182,apps_30,How many jobs have you applied to in the last 30 days?,16 to 30,35,19.2
+2026-12,182,apps_30,How many jobs have you applied to in the last 30 days?,31 to 60,21,11.5
+2026-12,182,apps_30,How many jobs have you applied to in the last 30 days?,More than 60,14,7.7
+2026-12,182,interviews_30,How many interviews did you get in the last 30 days?,None,102,56.0
+2026-12,182,interviews_30,How many interviews did you get in the last 30 days?,1,25,13.7
+2026-12,182,interviews_30,How many interviews did you get in the last 30 days?,2 or 3,37,20.3
+2026-12,182,interviews_30,How many interviews did you get in the last 30 days?,4 or 5,15,8.2
+2026-12,182,interviews_30,How many interviews did you get in the last 30 days?,6 or more,3,1.6
+2026-12,182,no_reply,How many of the employers you applied to never replied?,Almost none,37,20.3
+2026-12,182,no_reply,How many of the employers you applied to never replied?,About a quarter,29,15.9
+2026-12,182,no_reply,How many of the employers you applied to never replied?,About half,25,13.7
+2026-12,182,no_reply,How many of the employers you applied to never replied?,About three quarters,34,18.7
+2026-12,182,no_reply,How many of the employers you applied to never replied?,Almost all,48,26.4
+2026-12,182,no_reply,How many of the employers you applied to never replied?,I have not applied yet,9,4.9
+2026-12,182,frustration,What is the most frustrating part of looking for a job?,Never hearing back,93,51.1
+2026-12,182,frustration,What is the most frustrating part of looking for a job?,Pay that is not listed,3,1.6
+2026-12,182,frustration,What is the most frustrating part of looking for a job?,Long applications,9,4.9
+2026-12,182,frustration,What is the most frustrating part of looking for a job?,Jobs that are fake or already filled,46,25.3
+2026-12,182,frustration,What is the most frustrating part of looking for a job?,Too many interview rounds,7,3.8
+2026-12,182,frustration,What is the most frustrating part of looking for a job?,Too few openings in my field,3,1.6
+2026-12,182,frustration,What is the most frustrating part of looking for a job?,Being told I am over or under qualified,21,11.5
+2026-12,182,sources,Where do you find jobs? Pick all that apply.,Job boards,119,65.4
+2026-12,182,sources,Where do you find jobs? Pick all that apply.,Company websites,101,55.5
+2026-12,182,sources,Where do you find jobs? Pick all that apply.,LinkedIn,154,84.6
+2026-12,182,sources,Where do you find jobs? Pick all that apply.,People I know,41,22.5
+2026-12,182,sources,Where do you find jobs? Pick all that apply.,Recruiters and staffing firms,52,28.6
+2026-12,182,sources,Where do you find jobs? Pick all that apply.,Social media,43,23.6
+2026-12,182,sources,Where do you find jobs? Pick all that apply.,Search engines,62,34.1
+2026-12,182,scam,Have you come across a fake or scam job post?,"Yes, more than once",120,65.9
+2026-12,182,scam,Have you come across a fake or scam job post?,"Yes, once",16,8.8
+2026-12,182,scam,Have you come across a fake or scam job post?,No,17,9.3
+2026-12,182,scam,Have you come across a fake or scam job post?,Not sure,29,15.9
+2026-12,182,process_length,What is the longest hiring process you would stay in?,About a week,24,13.2
+2026-12,182,process_length,What is the longest hiring process you would stay in?,About two weeks,60,33.0
+2026-12,182,process_length,What is the longest hiring process you would stay in?,Three to four weeks,31,17.0
+2026-12,182,process_length,What is the longest hiring process you would stay in?,One to two months,10,5.5
+2026-12,182,process_length,What is the longest hiring process you would stay in?,As long as it takes,57,31.3
+2026-12,182,rounds,How many interview rounds is too many?,More than one,12,6.6
+2026-12,182,rounds,How many interview rounds is too many?,More than two,75,41.2
+2026-12,182,rounds,How many interview rounds is too many?,More than three,47,25.8
+2026-12,182,rounds,How many interview rounds is too many?,More than four,16,8.8
+2026-12,182,rounds,How many interview rounds is too many?,No number is too many,32,17.6
+2026-12,182,ai_use,Do you use AI tools for your resume or applications?,"Yes, regularly",21,11.5
+2026-12,182,ai_use,Do you use AI tools for your resume or applications?,Sometimes,86,47.3
+2026-12,182,ai_use,Do you use AI tools for your resume or applications?,"Not yet, but I plan to",8,4.4
+2026-12,182,ai_use,Do you use AI tools for your resume or applications?,No,67,36.8
+2026-12,182,ai_screen,How do you feel about employers using AI to screen applications?,Comfortable,36,19.8
+2026-12,182,ai_screen,How do you feel about employers using AI to screen applications?,Neutral,51,28.0
+2026-12,182,ai_screen,How do you feel about employers using AI to screen applications?,Uncomfortable,21,11.5
+2026-12,182,ai_screen,How do you feel about employers using AI to screen applications?,It depends on how it is used,74,40.7
+2026-12,182,confidence,How confident are you that you will find a job in the next three months?,Very confident,72,39.6
+2026-12,182,confidence,How confident are you that you will find a job in the next three months?,Somewhat confident,85,46.7
+2026-12,182,confidence,How confident are you that you will find a job in the next three months?,Not very confident,19,10.4
+2026-12,182,confidence,How confident are you that you will find a job in the next three months?,Not confident at all,6,3.3
+2026-12,182,remote_cut,Would you take lower pay to work remotely?,No,58,31.9
+2026-12,182,remote_cut,Would you take lower pay to work remotely?,"Yes, up to 5% less",76,41.8
+2026-12,182,remote_cut,Would you take lower pay to work remotely?,"Yes, up to 10% less",20,11.0
+2026-12,182,remote_cut,Would you take lower pay to work remotely?,"Yes, more than 10% less",8,4.4
+2026-12,182,remote_cut,Would you take lower pay to work remotely?,I already work remotely,20,11.0
+all,182,level,What level would you consider yourself in your field?,Entry level,60,33.0
+all,182,level,What level would you consider yourself in your field?,Mid level,64,35.2
+all,182,level,What level would you consider yourself in your field?,Senior,31,17.0
+all,182,level,What level would you consider yourself in your field?,Lead or manager,24,13.2
+all,182,level,What level would you consider yourself in your field?,Director or above,3,1.6
+all,182,years,How many years of work experience do you have?,Less than 1,16,8.8
+all,182,years,How many years of work experience do you have?,1 to 2,23,12.6
+all,182,years,How many years of work experience do you have?,3 to 5,35,19.2
+all,182,years,How many years of work experience do you have?,6 to 10,32,17.6
+all,182,years,How many years of work experience do you have?,11 to 15,23,12.6
+all,182,years,How many years of work experience do you have?,16 or more,53,29.1
+all,182,field,"Which field do you work in, or want to work in?",Customer service and support,40,22.0
+all,182,field,"Which field do you work in, or want to work in?",Administrative and office,59,32.4
+all,182,field,"Which field do you work in, or want to work in?",Accounting and finance,16,8.8
+all,182,field,"Which field do you work in, or want to work in?",Healthcare,9,4.9
+all,182,field,"Which field do you work in, or want to work in?",Technology and IT,14,7.7
+all,182,field,"Which field do you work in, or want to work in?",Sales,2,1.1
+all,182,field,"Which field do you work in, or want to work in?",Marketing,5,2.7
+all,182,field,"Which field do you work in, or want to work in?",Human resources,7,3.8
+all,182,field,"Which field do you work in, or want to work in?",Operations and logistics,10,5.5
+all,182,field,"Which field do you work in, or want to work in?",Education,4,2.2
+all,182,field,"Which field do you work in, or want to work in?",Engineering,1,0.5
+all,182,field,"Which field do you work in, or want to work in?",Legal,1,0.5
+all,182,field,"Which field do you work in, or want to work in?",Skilled trades and manufacturing,0,0.0
+all,182,field,"Which field do you work in, or want to work in?",Hospitality and retail,5,2.7
+all,182,field,"Which field do you work in, or want to work in?",Something else,9,4.9
+all,182,situation,Which best describes you right now?,Employed and actively looking,70,38.5
+all,182,situation,Which best describes you right now?,Employed and open to offers,25,13.7
+all,182,situation,Which best describes you right now?,Not working and looking,50,27.5
+all,182,situation,Which best describes you right now?,Student or recent graduate,13,7.1
+all,182,situation,Which best describes you right now?,Returning to work after a break,24,13.2
+all,182,education,What is your highest level of education?,High school or GED,30,16.5
+all,182,education,What is your highest level of education?,Some college,44,24.2
+all,182,education,What is your highest level of education?,Associate degree,21,11.5
+all,182,education,What is your highest level of education?,Bachelor's degree,62,34.1
+all,182,education,What is your highest level of education?,Master's degree or higher,20,11.0
+all,182,education,What is your highest level of education?,Trade or vocational certificate,5,2.7
+all,182,salary_target,What yearly salary range are you looking for?,Entry level: Under $35k,9,4.9
+all,182,salary_target,What yearly salary range are you looking for?,Entry level: $35k to $45k,15,8.2
+all,182,salary_target,What yearly salary range are you looking for?,Entry level: $45k to $55k,21,11.5
+all,182,salary_target,What yearly salary range are you looking for?,Entry level: $55k to $65k,13,7.1
+all,182,salary_target,What yearly salary range are you looking for?,Entry level: Over $65k,2,1.1
+all,182,salary_target,What yearly salary range are you looking for?,Mid level: Under $50k,9,4.9
+all,182,salary_target,What yearly salary range are you looking for?,Mid level: $50k to $65k,38,20.9
+all,182,salary_target,What yearly salary range are you looking for?,Mid level: $65k to $80k,13,7.1
+all,182,salary_target,What yearly salary range are you looking for?,Mid level: $80k to $100k,3,1.6
+all,182,salary_target,What yearly salary range are you looking for?,Mid level: Over $100k,1,0.5
+all,182,salary_target,What yearly salary range are you looking for?,Senior: Under $70k,13,7.1
+all,182,salary_target,What yearly salary range are you looking for?,Senior: $70k to $90k,17,9.3
+all,182,salary_target,What yearly salary range are you looking for?,Senior: $90k to $110k,1,0.5
+all,182,salary_target,What yearly salary range are you looking for?,Senior: $110k to $140k,0,0.0
+all,182,salary_target,What yearly salary range are you looking for?,Senior: Over $140k,0,0.0
+all,182,salary_target,What yearly salary range are you looking for?,Lead or manager: Under $80k,13,7.1
+all,182,salary_target,What yearly salary range are you looking for?,Lead or manager: $80k to $100k,9,4.9
+all,182,salary_target,What yearly salary range are you looking for?,Lead or manager: $100k to $130k,1,0.5
+all,182,salary_target,What yearly salary range are you looking for?,Lead or manager: $130k to $160k,1,0.5
+all,182,salary_target,What yearly salary range are you looking for?,Lead or manager: Over $160k,0,0.0
+all,182,salary_target,What yearly salary range are you looking for?,Director or above: Under $120k,3,1.6
+all,182,salary_target,What yearly salary range are you looking for?,Director or above: $120k to $150k,0,0.0
+all,182,salary_target,What yearly salary range are you looking for?,Director or above: $150k to $200k,0,0.0
+all,182,salary_target,What yearly salary range are you looking for?,Director or above: $200k to $250k,0,0.0
+all,182,salary_target,What yearly salary range are you looking for?,Director or above: Over $250k,0,0.0
+all,182,salary_now,What is your current or most recent yearly pay?,I have not had a paid job yet,11,6.0
+all,182,salary_now,What is your current or most recent yearly pay?,Under $35k,40,22.0
+all,182,salary_now,What is your current or most recent yearly pay?,$35k to $50k,60,33.0
+all,182,salary_now,What is your current or most recent yearly pay?,$50k to $65k,26,14.3
+all,182,salary_now,What is your current or most recent yearly pay?,$65k to $80k,14,7.7
+all,182,salary_now,What is your current or most recent yearly pay?,$80k to $100k,6,3.3
+all,182,salary_now,What is your current or most recent yearly pay?,$100k to $130k,2,1.1
+all,182,salary_now,What is your current or most recent yearly pay?,$130k to $160k,0,0.0
+all,182,salary_now,What is your current or most recent yearly pay?,Over $160k,0,0.0
+all,182,salary_now,What is your current or most recent yearly pay?,Prefer not to say,23,12.6
+all,182,pay_type,Would you rather be paid hourly or by salary?,Hourly,52,28.6
+all,182,pay_type,Would you rather be paid hourly or by salary?,Salary,33,18.1
+all,182,pay_type,Would you rather be paid hourly or by salary?,No preference,97,53.3
+all,182,raise_switch,What is the smallest raise that would make you change jobs?,I would move for the same pay,45,24.7
+all,182,raise_switch,What is the smallest raise that would make you change jobs?,About 5%,35,19.2
+all,182,raise_switch,What is the smallest raise that would make you change jobs?,About 10%,32,17.6
+all,182,raise_switch,What is the smallest raise that would make you change jobs?,About 15%,24,13.2
+all,182,raise_switch,What is the smallest raise that would make you change jobs?,About 20%,24,13.2
+all,182,raise_switch,What is the smallest raise that would make you change jobs?,More than 20%,22,12.1
+all,182,no_pay_listed,"When a job post does not list the pay, what do you do?",I do not apply,10,5.5
+all,182,no_pay_listed,"When a job post does not list the pay, what do you do?",I am less likely to apply,83,45.6
+all,182,no_pay_listed,"When a job post does not list the pay, what do you do?",It does not change anything,89,48.9
+all,182,arrangement,Where do you want to work?,Remote only,149,81.9
+all,182,arrangement,Where do you want to work?,Hybrid,7,3.8
+all,182,arrangement,Where do you want to work?,On site,0,0.0
+all,182,arrangement,Where do you want to work?,No preference,26,14.3
+all,182,commute,What is the longest one-way commute you would accept?,"None, I only want remote work",97,53.3
+all,182,commute,What is the longest one-way commute you would accept?,Up to 15 minutes,17,9.3
+all,182,commute,What is the longest one-way commute you would accept?,Up to 30 minutes,38,20.9
+all,182,commute,What is the longest one-way commute you would accept?,Up to 45 minutes,18,9.9
+all,182,commute,What is the longest one-way commute you would accept?,Up to an hour,7,3.8
+all,182,commute,What is the longest one-way commute you would accept?,More than an hour,5,2.7
+all,182,relocate,Would you move for a job?,Yes,8,4.4
+all,182,relocate,Would you move for a job?,"Yes, for the right offer",82,45.1
+all,182,relocate,Would you move for a job?,No,92,50.5
+all,182,job_type,What kind of work are you looking for?,Full time,114,62.6
+all,182,job_type,What kind of work are you looking for?,Part time,7,3.8
+all,182,job_type,What kind of work are you looking for?,Contract or temporary,1,0.5
+all,182,job_type,What kind of work are you looking for?,Any of these,60,33.0
+all,182,factors,What matters most when you choose a job? Pick up to three.,Pay,93,51.1
+all,182,factors,What matters most when you choose a job? Pick up to three.,Remote or flexible work,118,64.8
+all,182,factors,What matters most when you choose a job? Pick up to three.,Career growth,65,35.7
+all,182,factors,What matters most when you choose a job? Pick up to three.,Job stability,70,38.5
+all,182,factors,What matters most when you choose a job? Pick up to three.,Benefits,32,17.6
+all,182,factors,What matters most when you choose a job? Pick up to three.,A good manager and team,53,29.1
+all,182,factors,What matters most when you choose a job? Pick up to three.,What the company does,15,8.2
+all,182,factors,What matters most when you choose a job? Pick up to three.,The schedule,28,15.4
+all,182,benefit,Which benefit matters most to you?,Health insurance,55,30.2
+all,182,benefit,Which benefit matters most to you?,Paid time off,22,12.1
+all,182,benefit,Which benefit matters most to you?,Retirement plan with a match,13,7.1
+all,182,benefit,Which benefit matters most to you?,Remote or flexible work,83,45.6
+all,182,benefit,Which benefit matters most to you?,Bonus,3,1.6
+all,182,benefit,Which benefit matters most to you?,Training or tuition help,6,3.3
+all,182,benefit,Which benefit matters most to you?,Parental leave,0,0.0
+all,182,search_length,How long have you been looking?,I just started,31,17.0
+all,182,search_length,How long have you been looking?,Less than a month,34,18.7
+all,182,search_length,How long have you been looking?,1 to 3 months,47,25.8
+all,182,search_length,How long have you been looking?,3 to 6 months,30,16.5
+all,182,search_length,How long have you been looking?,6 to 12 months,18,9.9
+all,182,search_length,How long have you been looking?,More than a year,22,12.1
+all,182,apps_30,How many jobs have you applied to in the last 30 days?,None,3,1.6
+all,182,apps_30,How many jobs have you applied to in the last 30 days?,1 to 5,55,30.2
+all,182,apps_30,How many jobs have you applied to in the last 30 days?,6 to 15,54,29.7
+all,182,apps_30,How many jobs have you applied to in the last 30 days?,16 to 30,35,19.2
+all,182,apps_30,How many jobs have you applied to in the last 30 days?,31 to 60,21,11.5
+all,182,apps_30,How many jobs have you applied to in the last 30 days?,More than 60,14,7.7
+all,182,interviews_30,How many interviews did you get in the last 30 days?,None,102,56.0
+all,182,interviews_30,How many interviews did you get in the last 30 days?,1,25,13.7
+all,182,interviews_30,How many interviews did you get in the last 30 days?,2 or 3,37,20.3
+all,182,interviews_30,How many interviews did you get in the last 30 days?,4 or 5,15,8.2
+all,182,interviews_30,How many interviews did you get in the last 30 days?,6 or more,3,1.6
+all,182,no_reply,How many of the employers you applied to never replied?,Almost none,37,20.3
+all,182,no_reply,How many of the employers you applied to never replied?,About a quarter,29,15.9
+all,182,no_reply,How many of the employers you applied to never replied?,About half,25,13.7
+all,182,no_reply,How many of the employers you applied to never replied?,About three quarters,34,18.7
+all,182,no_reply,How many of the employers you applied to never replied?,Almost all,48,26.4
+all,182,no_reply,How many of the employers you applied to never replied?,I have not applied yet,9,4.9
+all,182,frustration,What is the most frustrating part of looking for a job?,Never hearing back,93,51.1
+all,182,frustration,What is the most frustrating part of looking for a job?,Pay that is not listed,3,1.6
+all,182,frustration,What is the most frustrating part of looking for a job?,Long applications,9,4.9
+all,182,frustration,What is the most frustrating part of looking for a job?,Jobs that are fake or already filled,46,25.3
+all,182,frustration,What is the most frustrating part of looking for a job?,Too many interview rounds,7,3.8
+all,182,frustration,What is the most frustrating part of looking for a job?,Too few openings in my field,3,1.6
+all,182,frustration,What is the most frustrating part of looking for a job?,Being told I am over or under qualified,21,11.5
+all,182,sources,Where do you find jobs? Pick all that apply.,Job boards,119,65.4
+all,182,sources,Where do you find jobs? Pick all that apply.,Company websites,101,55.5
+all,182,sources,Where do you find jobs? Pick all that apply.,LinkedIn,154,84.6
+all,182,sources,Where do you find jobs? Pick all that apply.,People I know,41,22.5
+all,182,sources,Where do you find jobs? Pick all that apply.,Recruiters and staffing firms,52,28.6
+all,182,sources,Where do you find jobs? Pick all that apply.,Social media,43,23.6
+all,182,sources,Where do you find jobs? Pick all that apply.,Search engines,62,34.1
+all,182,scam,Have you come across a fake or scam job post?,"Yes, more than once",120,65.9
+all,182,scam,Have you come across a fake or scam job post?,"Yes, once",16,8.8
+all,182,scam,Have you come across a fake or scam job post?,No,17,9.3
+all,182,scam,Have you come across a fake or scam job post?,Not sure,29,15.9
+all,182,process_length,What is the longest hiring process you would stay in?,About a week,24,13.2
+all,182,process_length,What is the longest hiring process you would stay in?,About two weeks,60,33.0
+all,182,process_length,What is the longest hiring process you would stay in?,Three to four weeks,31,17.0
+all,182,process_length,What is the longest hiring process you would stay in?,One to two months,10,5.5
+all,182,process_length,What is the longest hiring process you would stay in?,As long as it takes,57,31.3
+all,182,rounds,How many interview rounds is too many?,More than one,12,6.6
+all,182,rounds,How many interview rounds is too many?,More than two,75,41.2
+all,182,rounds,How many interview rounds is too many?,More than three,47,25.8
+all,182,rounds,How many interview rounds is too many?,More than four,16,8.8
+all,182,rounds,How many interview rounds is too many?,No number is too many,32,17.6
+all,182,ai_use,Do you use AI tools for your resume or applications?,"Yes, regularly",21,11.5
+all,182,ai_use,Do you use AI tools for your resume or applications?,Sometimes,86,47.3
+all,182,ai_use,Do you use AI tools for your resume or applications?,"Not yet, but I plan to",8,4.4
+all,182,ai_use,Do you use AI tools for your resume or applications?,No,67,36.8
+all,182,ai_screen,How do you feel about employers using AI to screen applications?,Comfortable,36,19.8
+all,182,ai_screen,How do you feel about employers using AI to screen applications?,Neutral,51,28.0
+all,182,ai_screen,How do you feel about employers using AI to screen applications?,Uncomfortable,21,11.5
+all,182,ai_screen,How do you feel about employers using AI to screen applications?,It depends on how it is used,74,40.7
+all,182,confidence,How confident are you that you will find a job in the next three months?,Very confident,72,39.6
+all,182,confidence,How confident are you that you will find a job in the next three months?,Somewhat confident,85,46.7
+all,182,confidence,How confident are you that you will find a job in the next three months?,Not very confident,19,10.4
+all,182,confidence,How confident are you that you will find a job in the next three months?,Not confident at all,6,3.3
+all,182,remote_cut,Would you take lower pay to work remotely?,No,58,31.9
+all,182,remote_cut,Would you take lower pay to work remotely?,"Yes, up to 5% less",76,41.8
+all,182,remote_cut,Would you take lower pay to work remotely?,"Yes, up to 10% less",20,11.0
+all,182,remote_cut,Would you take lower pay to work remotely?,"Yes, more than 10% less",8,4.4
+all,182,remote_cut,Would you take lower pay to work remotely?,I already work remotely,20,11.0
